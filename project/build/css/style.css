@@ -1825,6 +1825,9 @@ ul.submenu li a:focus {
     padding: 0;
   }
 }
+.slider {
+  margin-bottom: 50px;
+}
 .slider__list {
   position: relative;
 }
@@ -2041,6 +2044,28 @@ ul.submenu li a:focus {
   .slider__next {
     display: none;
   }
+}
+.advantages {
+  margin-bottom: 50px;
+}
+.advantages__list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 50px;
+}
+.advantages__list li {
+  width: 25%;
+  font-size: 16px;
+  line-height: 20px;
+  text-align: center;
+}
+.advantages__list li span {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 20px;
+  font-weight: 600;
+  font-stretch: condensed;
 }
 .form {
   min-height: 160px;
