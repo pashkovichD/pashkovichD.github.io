@@ -10,12 +10,23 @@
 		font-size: 16px;
 		line-height: 20px;
 		text-align: center;
+		// background-color: red;
 		span {
 			display: block;
 			margin-bottom: 5px;
 			font-size: 20px;
 			font-weight: 600;
 			font-stretch: condensed;
+		}
+	}
+}
+
+@media (max-width: @tablet-width) {
+	.advantages__list {
+		flex-wrap: wrap;
+		gap: 30px;
+		li {
+			width: calc(50% - 15px);
 		}
 	}
 }

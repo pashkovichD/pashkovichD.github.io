@@ -2067,6 +2067,16 @@ ul.submenu li a:focus {
   font-weight: 600;
   font-stretch: condensed;
 }
+@media (max-width: 767px) {
+  .advantages__list {
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    gap: 30px;
+  }
+  .advantages__list li {
+    width: calc(50% - 15px);
+  }
+}
 .form {
   min-height: 160px;
   font-family: 'Montserrat', sans-serif;
