@@ -2059,13 +2059,18 @@ ul.submenu li a:focus {
   font-size: 16px;
   line-height: 20px;
   text-align: center;
+  color: rgba(0, 0, 0, 0.7);
+}
+.advantages__list li svg {
+  margin-bottom: 10px;
+  fill: #cd4b44;
 }
 .advantages__list li span {
   display: block;
   margin-bottom: 5px;
   font-size: 20px;
   font-weight: 600;
-  font-stretch: condensed;
+  color: #000000;
 }
 @media (max-width: 767px) {
   .advantages__list {
