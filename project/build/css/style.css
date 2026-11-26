@@ -2046,7 +2046,7 @@ ul.submenu li a:focus {
   }
 }
 .advantages {
-  margin-bottom: 50px;
+  margin-bottom: 100px;
 }
 .advantages__list {
   display: -webkit-box;
@@ -2117,6 +2117,16 @@ ul.submenu li a:focus {
   .advantages__list li svg {
     margin-right: 20px;
   }
+}
+.production__title {
+  font-size: 28px;
+  line-height: normal;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-align: left;
+}
+.production__title span {
+  color: #cd4b44;
 }
 .form {
   min-height: 160px;
