@@ -2062,6 +2062,8 @@ ul.submenu li a:focus {
   color: rgba(0, 0, 0, 0.7);
 }
 .advantages__list li svg {
+  width: 60px;
+  height: 60px;
   margin-bottom: 10px;
   fill: #cd4b44;
 }
