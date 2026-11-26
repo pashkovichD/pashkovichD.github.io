@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<title>Проект - компания по производству стендов, адресных табличек и схем</title>
+	<!-- <link rel="shortcut icon" href="favicon.ico" type="image/x-icon"> -->
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<meta name="description" content="">
+	<meta name="keywords" content="">
+
+	<!-- preload-загрузка изображений для разных экранов -->
+	<!-- <link rel="preload" media="(min-width: 1200px)" fetchpriority="high" as="image" href="img/banner@2x.webp" type="image/webp">
+	<link rel="preload" media="(min-width: 768px & max-width: 1199px)" fetchpriority="high" as="image" href="img/banner-tablet@2x.webp" type="image/webp">
+	<link rel="preload" media="(max-width: 767px)" fetchpriority="high" as="image" href="img/banner-mobile@2x.webp" type="image/webp">
+	
+	<link rel="preload" fetchpriority="high" as="image" href="img/honeycomb.webp" type="image/webp"> -->
+
+	<!-- локально -->
+	<link rel="stylesheet" href="css/swiper/swiper-bundle.css">
+	<!-- <script src="js/swiper/swiper-bundle.min.js"></script> -->
+	<!-- локально -->
+
+	<link rel="stylesheet" href="css/style.min.css">
+</head>
+
+<body>
+	
+	<h1 class="visually-hidden">Компания по производству стендов, адресных табличек и схем</h1>
+	<!-- <div style="display: none;">
+		<include src="source/img/sprite.svg"></include>
+	</div> -->
+
+	<!-- <div style="display: none;">
+		<include src="build/img/sprite.svg"></include>
+	</div> -->
+
+	<header class="page-header">
+		<div class="page-header__top">
+			<div class="page-header__top-container container">
+				<a class="page-header__map map" href="https://yandex.by/maps/-/CXeSaSL6" aria-label="г. Минск, ул. Куйбышева, 57" target="_blank"><svg width="20" height="27" fill="#000000"><use xlink:href="img/sprite.svg#icon-map"></use></svg>г. Минск<span>, ул. Куйбышева, 57</span></a>
+				<a class="page-header__email email" href="mailto:info@example.com" aria-label="e-mail компании info@example.com"><svg fill="#5acf28" width="21" height="14"><use xlink:href="img/sprite.svg#icon-email"></use></svg><span class="tooltip">info@example.com</span></a>
+				<a class="page-header__phone phone" href="tel:+80297777777" aria-label="8(029) 777-77-77"><svg width="20" height="20" fill="#000000"><use xlink:href="img/sprite.svg#icon-phone"></use></svg><span class="tooltip">8(029) 777-77-77</span></a>
+				<button class="cart">
+					<svg fill="#ffffff" width="25" height="22">
+						<use xlink:href="img/sprite.svg#icon-cart"></use>
+					</svg>
+					<span class="number">1</span>
+					<span class="visually-hidden">Корзина товаров</span>
+				</button>
+			</div>
+		</div>		
+
+		<div class="page-header__bottom container">
+			<div class="page-header__logo">
+				<a class="logo" href="https://example.com/">
+					<svg fill="#ffffff" width="135" height="60">
+						<use xlink:href="img/sprite.svg#icon-logo"></use>
+					</svg>
+					<span class="visually-hidden">Логотип компании Проект</span>
+				</a>
+				<p class="slogan">Адресные таблички, стенды и схемы любой сложности</p>
+			</div>
+
+			<div class="page-header__menu">
+				<button class="page-header__toggle-nav hamburger" type="button" aria-label="Открыть меню">
+					<span class="visually-hidden">Открыть меню</span>
+					<span class="hamburger__line"></span>
+				</button>
+				<nav class="page-header__nav menu">
+					<h2 class="visually-hidden">Главное меню</h2>
+					<ul class="page-header__nav-list menu__list">
+						<li class="menu__item menu__item--active"><a href="">О нас</a></li>
+						<li class="menu__item"><a href="">Доставка</a></li>
+						<li class="menu__item"><a href="">Оплата</a></li>
+						<li class="menu__item"><a href="">Отзывы</a></li>
+						<li class="menu__item"><a href="">Контакты</a></li>
+					</ul>
+				</nav>	
+			</div>			
+		</div>
+	</header>
+
+	<div class="top-line">
+		<div class="top-line__wrapper container">
+			<button class="btn-catalog">
+				<svg fill="#ffffff" width="25" height="22">
+					<use xlink:href="img/sprite.svg#icon-catalog"></use>
+				</svg>
+				<span class="text">Каталог<span> продукции</span></span>
+			</button>
+
+			<!-- <div class="marquee-wrapper">
+				<div class="marquee">
+					<span>На заказ более 500 BYN действует скидка 10% </span>
+					<span>На заказ более 500 BYN действует скидка 10% </span>
+					<span>На заказ более 500 BYN действует скидка 10% </span>
+				</div>
+			</div> -->
+
+		</div>
+	</div>
+
+	<main class="page-main container">
+		<div class="sidebar">
+			<ul class="sidebar__menu">
+				<li><a href="">Таблички на дом</a></li>
+				<li><a href="">Фигурные таблички</a></li>
+				<li class="item-with-submenu">
+					<a href="">Информационные таблички</a>
+					<div class="submenu-wrapper">
+						<ul class="submenu">
+							<li><a href="">Ведется видеонаблюдение</a></li>
+							<li><a href="">Не входить</a></li>
+							<li><a href="">Не курить</a></li>
+							<li><a href="">Злая собака</a></li>
+							<li><a href="">Охрана</a></li>
+						</ul>
+					</div>
+				</li>
+				<li class="item-with-submenu">
+					<a href="">Таблички на дверь</a>
+					<div class="submenu-wrapper">
+						<ul class="submenu">
+							<li><a href="">Номера кабинетов</a></li>
+							<li><a href="">Табличка "Туалет"</a></li>
+							<li><a href="">Для школ</a></li>
+							<li><a href="">Для детских садов</a></li>
+						</ul>
+					</div>
+				</li>
+				<li><a href="">Стенды</a></li>
+				<li class="item-with-submenu">
+					<a href="">Знаки безопасности</a>
+					<div class="submenu-wrapper">
+						<ul class="submenu">
+							<li><a href="">Пожарные</a></li>
+							<li><a href="">Знаки "Газ"</a></li>
+							<li><a href="">Эвакуационные</a></li>
+							<li><a href="">Запрещающие</a></li>
+							<li><a href="">Медицинские</a></li>
+							<li><a href="">Помещения</a></li>
+							<li><a href="">Для автотранспорта</a></li>
+						</ul>
+					</div>
+				</li>
+				<li class="item-with-submenu">
+					<a href="">Наклейки</a>
+					<div class="submenu-wrapper">
+						<ul class="submenu">
+							<li><a href="">НЕ курить</a></li>
+							<li><a href="">Видеонаблюдение</a></li>
+							<li><a href="">Охрана</a></li>
+							<li><a href="">На дверь</a></li>
+							<li><a href="">Для магазинов</a></li>
+							<li><a href="">Разные</a></li>
+							<li><a href="">На машину</a></li>
+						</ul>
+					</div>
+				</li>
+			</ul>
+			<div class="overlay"></div>
+		</div>
+		<div class="content">
+			<section class="slider">
+				<h2 class="visually-hidden">Презентация услуг компании</h2>
+				<div class="slider__list swiper">
+					<div class="swiper-wrapper">
+						<div class="slider__item swiper-slide">
+							<picture>
+								<!-- <source type="image/webp" srcset="https://jreo.by/wp-content/uploads/2020/04/photo1.webp 1x, https://jreo.by/wp-content/uploads/2020/04/photo1@2x.webp 2x"> -->
+								<img src="img/slider/slider-1.webp" srcset="img/slider/slider-1@2x.webp 2x" alt="Адресные таблички">
+							</picture>
+							<div class="slider__description">
+								<h3 class="slider__title">Адресные таблички под заказ</h3>
+								<p class="slider__text">Изготовление адресных табличек, для частных домов, организаций, парковок и общественных мест</p>
+							</div>
+						</div>
+						<div class="slider__item swiper-slide">
+							<picture>
+								<!-- <source type="image/webp" srcset="https://jreo.by/wp-content/uploads/2020/04/photo1.webp 1x, https://jreo.by/wp-content/uploads/2020/04/photo1@2x.webp 2x"> -->
+								<img src="img/slider/slider-2.webp" srcset="img/slider/slider-2@2x.webp 2x" alt="Информационные стенды">
+							</picture>
+							<div class="slider__description">
+								<h3 class="slider__title">Информационные стенды</h3>
+								<p class="slider__text">Создание эффективных визуальных решений для представления информации</p>
+							</div>
+						</div>
+						<div class="slider__item swiper-slide">
+							<picture>
+								<!-- <source type="image/webp" srcset="https://jreo.by/wp-content/uploads/2020/04/photo1.webp 1x, https://jreo.by/wp-content/uploads/2020/04/photo1@2x.webp 2x"> -->
+								<img src="img/slider/slider-3.webp" srcset="img/slider/slider-3@2x.webp 2x" alt="Информационные стенды">
+							</picture>
+							<div class="slider__description">
+								<h3 class="slider__title">Изготовление схем</h3>
+								<p class="slider__text">Делаем информацию доступной, наглядной и понятной для пользователя</p>
+							</div>
+						</div>
+					</div>
+					<!-- <div class="slider__pagination"></div> -->
+					<div class="slider__prev"><span class="visually-hidden">Предыдущий слайд</span></div>
+  					<div class="slider__next"><span class="visually-hidden">Следующий слайд</span></div>
+				</div>
+			</section>
+
+			<section class="advantages">
+				<h2 class="visually-hidden">Почему мы лучшие</h2>
+				<ul class="advantages__list">
+					<li>
+						<svg fill="#ffffff" width="60" height="60">
+							<use xlink:href="img/sprite.svg#icon-24"></use>
+						</svg>
+						<p><span>Изготовление</span>24 часа</p>
+					</li>
+					<li>
+						<svg fill="#ffffff" width="60" height="60">
+							<use xlink:href="img/sprite.svg#icon-delivery"></use>
+						</svg>
+						<p><span>Доставка</span>в любую точку РБ</p>
+					</li>
+					<li>
+						<svg fill="#ffffff" width="60" height="60">
+							<use xlink:href="img/sprite.svg#icon-materials"></use>
+						</svg>
+						<p><span>Материалы</span>высшего качества</p>
+					</li>
+					<li>
+						<svg fill="#ffffff" width="60" height="60">
+							<use xlink:href="img/sprite.svg#icon-prices"></use>
+						</svg>
+						<p><span>Цены</span>самые выгодные на всю продукцию</p>
+					</li>
+				</ul>
+			</section>
+
+			<section class="production">
+				<h2 class="production__title">Что мы <span>производим</span></h2>
+			</section>
+
+
+		</div>
+		<!-- <section class="banner container">
+			<picture>
+				<source media="(min-width: 1200px)" type="image/webp" srcset="img/banner.webp 1x, img/banner@2x.webp 2x">
+				<source media="(min-width: 768px)" type="image/webp" srcset="img/banner-tablet.webp 1x, img/banner-tablet@2x.webp 2x">
+				<source type="image/webp" srcset="img/banner-mobile.webp 1x, img/banner-mobile@2x.webp 2x">
+
+				<source media="(min-width: 1200px)" srcset="img/banner.jpg 1x, img/banner@2x.jpg 2x">
+				<source media="(min-width: 768px)" srcset="img/banner-tablet.jpg 1x, img/banner-tablet@2x.jpg 2x">
+				<img src="img/banner-mobile.jpg" srcset="img/banner-mobile@2x.jpg 2x" alt="Упаковка из сотового картона" width="1120" height="525" class="banner__img">
+			</picture>
+			<div class="banner__description">
+				<h2 class="banner__title">Упаковка из картона</h2>
+				<p class="banner__text">Упаковка из сотового картона обладает высокими демпферными свойствами. Собственный конструкторский отдел и уникальное оборудование позволяют изготавливать промышленную упаковку любых размеров</p>
+				<p class="banner__price">1000 &#8381;</p>
+				<div class="banner__buttons">
+					<a class="banner__order button" href="#">Заказать</a>
+					<a class="banner__more button--light"href="#">Подробнее</a>
+				</div>
+			</div>
+		</section> -->
+
+		<!-- <section class="bid container">
+			<h2 class="visually-hidden">Оставить заявку</h2>
+			<form method="POST" action="/" class="bid__form form">
+				<p class="bid__item form__item">
+					<label class="form__label" for="bid__name">Ваше имя</label>
+					<input class="form__input" type="text" name="bid__name" id="bid__name"  value=""
+					placeholder="Алексей">
+				</p>
+				<div class="bid__items">
+					<p class="bid__item bid__item--phone form__item">
+						<label class="form__label" for="bid__phone">Номер телефона</label>
+						<input class="form__input" type="tel" name="bid__phone" id="bid__phone" value="" placeholder="+375 (__) ___-__-__">
+					</p>
+					<p class="bid__item form__item">
+						<label class="form__label" for="bid__email">E-mail</label>
+						<input class="form__input" type="tel" name="bid__email" id="bid__email" value="" placeholder="info@site.by">
+					</p>
+				</div>
+				<input type="submit" class="bid__submit button form__submit" aria-label="Оставить заявку" value="Оставить заявку">	
+			</form>
+		</section> -->
+
+		<!-- <section class="development">
+			<h2 class="visually-hidden">Сайт находится в разработке</h2>
+			<div class="developer container">
+				<svg fill="#ffffff" width="73" height="65">
+					<use xlink:href="#icon-developer"></use>
+				</svg>
+				<p class="developer__text"><span class="developer__text-sorry">Извините!</span> Сайт находится в разработке!</p>
+			</div>
+		</section> -->
+		
+	</main>
+
+	<footer class="page-footer">
+		<h2 class="visually-hidden">Footer сайта</h2>
+		<p class="page-footer__copyright container">Copyright &copy; 2026</p>
+	</footer>
+
+	<script src="js/jquery-3.6.1.min.js"></script>
+	<script src="js/swiper/swiper-bundle.min.js"></script>
+	<script async="" src="js/jquery.maskedinput.min.js"></script>
+	<script async="" src="js/maskedinput.min.js"></script>
+
+	<script async="" src="js/common.min.js"></script>	
+	<!-- <script async src="js/hamburger.min.js"></script> -->
+	
+</body>
+</html>
+
+<!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script> -->
