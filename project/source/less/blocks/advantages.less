@@ -7,10 +7,9 @@
 	gap: 50px;
 	li {
 		width: 25%;
-		font-size: 16px;
-		line-height: 20px;
+		font-size: 15px;
+		line-height: 19px;
 		text-align: center;
-		// background-color: red;
 		color: rgba(0,0,0,.7);
 		svg {
 			width: 60px;
@@ -21,7 +20,7 @@
 		span {
 			display: block;
 			margin-bottom: 5px;
-			font-size: 20px;
+			font-size: 18px;
 			font-weight: 600;
 			color: #000000;
 		}
@@ -33,7 +32,32 @@
 		flex-wrap: wrap;
 		gap: 30px;
 		li {
+			display: flex;
+			align-items: center;
 			width: calc(50% - 15px);
+			text-align: left;
+			svg {
+				flex-grow: 0;
+				flex-shrink: 0;
+				margin-right: 30px;
+			}
+			p {
+				flex-grow: 1;
+				flex-shrink: 1;
+			}
+		}
+	}
+}
+
+@media (max-width: 600px) {
+	.advantages__list {
+		display: block;
+		li {			
+			width: 80%;
+			margin: 0 auto 20px;			
+			svg {
+				margin-right: 20px;
+			}
 		}
 	}
 }

@@ -2056,8 +2056,8 @@ ul.submenu li a:focus {
 }
 .advantages__list li {
   width: 25%;
-  font-size: 16px;
-  line-height: 20px;
+  font-size: 15px;
+  line-height: 19px;
   text-align: center;
   color: rgba(0, 0, 0, 0.7);
 }
@@ -2070,7 +2070,7 @@ ul.submenu li a:focus {
 .advantages__list li span {
   display: block;
   margin-bottom: 5px;
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 600;
   color: #000000;
 }
@@ -2081,7 +2081,41 @@ ul.submenu li a:focus {
     gap: 30px;
   }
   .advantages__list li {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
     width: calc(50% - 15px);
+    text-align: left;
+  }
+  .advantages__list li svg {
+    -webkit-box-flex: 0;
+        -ms-flex-positive: 0;
+            flex-grow: 0;
+    -ms-flex-negative: 0;
+        flex-shrink: 0;
+    margin-right: 30px;
+  }
+  .advantages__list li p {
+    -webkit-box-flex: 1;
+        -ms-flex-positive: 1;
+            flex-grow: 1;
+    -ms-flex-negative: 1;
+        flex-shrink: 1;
+  }
+}
+@media (max-width: 600px) {
+  .advantages__list {
+    display: block;
+  }
+  .advantages__list li {
+    width: 80%;
+    margin: 0 auto 20px;
+  }
+  .advantages__list li svg {
+    margin-right: 20px;
   }
 }
 .form {
