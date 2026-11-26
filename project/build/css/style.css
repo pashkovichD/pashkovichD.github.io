@@ -567,6 +567,30 @@ template {
     opacity: 1;
   }
 }
+@-webkit-keyframes openElement {
+  0% {
+    -webkit-transform: translateY(40px);
+            transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    -webkit-transform: translateY(0);
+            transform: translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes openElement {
+  0% {
+    -webkit-transform: translateY(40px);
+            transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    -webkit-transform: translateY(0);
+            transform: translateY(0);
+    opacity: 1;
+  }
+}
 @media (max-width: 767px) {
   @-webkit-keyframes openMenuAnimationList {
     0% {
@@ -2046,7 +2070,7 @@ ul.submenu li a:focus {
   }
 }
 .advantages {
-  margin-bottom: 100px;
+  margin-bottom: 50px;
 }
 .advantages__list {
   display: -webkit-box;
@@ -2060,6 +2084,29 @@ ul.submenu li a:focus {
   line-height: 19px;
   text-align: center;
   color: rgba(0, 0, 0, 0.7);
+  -webkit-animation-fill-mode: forwards;
+          animation-fill-mode: forwards;
+  -webkit-animation-duration: 0.3s;
+          animation-duration: 0.3s;
+  -webkit-animation-name: openElement;
+          animation-name: openElement;
+  -webkit-animation-delay: 500ms;
+          animation-delay: 500ms;
+  opacity: 0;
+  -webkit-transition: all 0.25s ease-out;
+  transition: all 0.25s ease-out;
+}
+.advantages__list li:nth-child(2) {
+  -webkit-animation-delay: 700ms;
+          animation-delay: 700ms;
+}
+.advantages__list li:nth-child(3) {
+  -webkit-animation-delay: 900ms;
+          animation-delay: 900ms;
+}
+.advantages__list li:nth-child(4) {
+  -webkit-animation-delay: 1100ms;
+          animation-delay: 1100ms;
 }
 .advantages__list li svg {
   width: 60px;
@@ -2118,7 +2165,13 @@ ul.submenu li a:focus {
     margin-right: 20px;
   }
 }
+.production {
+  padding: 30px 30px;
+  background-color: #ffffff;
+}
 .production__title {
+  margin: 0;
+  margin-bottom: 20px;
   font-size: 28px;
   line-height: normal;
   font-weight: 700;
@@ -2127,6 +2180,10 @@ ul.submenu li a:focus {
 }
 .production__title span {
   color: #cd4b44;
+}
+.production__desc {
+  font-size: 16px;
+  line-height: 1.75;
 }
 .form {
   min-height: 160px;

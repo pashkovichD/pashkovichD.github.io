@@ -1,5 +1,5 @@
 .advantages {
-	margin-bottom: 100px;
+	margin-bottom: 50px;
 }
 
 .advantages__list {
@@ -11,6 +11,21 @@
 		line-height: 19px;
 		text-align: center;
 		color: rgba(0,0,0,.7);
+		animation-fill-mode: forwards;
+		animation-duration: .3s;
+		animation-name: openElement;
+		animation-delay: 500ms;
+		opacity: 0;
+		transition: @animation;
+		&:nth-child(2) {
+			animation-delay: 700ms;
+		}
+		&:nth-child(3) {
+			animation-delay: 900ms;
+		}
+		&:nth-child(4) {
+			animation-delay: 1100ms;
+		}
 		svg {
 			width: 60px;
 			height: 60px;
