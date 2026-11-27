@@ -1,7 +1,9 @@
 let menuItem = document.querySelectorAll('.menu__list > li');
 let sidebarMenu = document.querySelectorAll('.sidebar__menu > li');
+let productionList = document.querySelectorAll('.production__list > li');
 addAnimationDelay(menuItem, 100, 100);
 addAnimationDelay(sidebarMenu, 300, 150);
+addAnimationDelay(productionList, 300, 200);
 
 function addAnimationDelay(element, start, diff) {
 	element.forEach((el, i) => {
