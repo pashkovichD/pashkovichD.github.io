@@ -567,30 +567,6 @@ template {
     opacity: 1;
   }
 }
-@-webkit-keyframes openElement {
-  0% {
-    -webkit-transform: translateY(40px);
-            transform: translateY(40px);
-    opacity: 0;
-  }
-  to {
-    -webkit-transform: translateY(0);
-            transform: translateY(0);
-    opacity: 1;
-  }
-}
-@keyframes openElement {
-  0% {
-    -webkit-transform: translateY(40px);
-            transform: translateY(40px);
-    opacity: 0;
-  }
-  to {
-    -webkit-transform: translateY(0);
-            transform: translateY(0);
-    opacity: 1;
-  }
-}
 @media (max-width: 767px) {
   @-webkit-keyframes openMenuAnimationList {
     0% {
@@ -639,6 +615,64 @@ template {
               transform: translateY(-20px);
       opacity: 0;
     }
+  }
+}
+/*--- Анимация при scrolle ---*/
+.open-to-top,
+.open-to-bottom,
+.open-to-left,
+.open-to-right {
+  opacity: 0;
+  -webkit-animation-fill-mode: forwards;
+          animation-fill-mode: forwards;
+  -webkit-animation-duration: 0.3s;
+          animation-duration: 0.3s;
+  -webkit-animation-delay: 300ms;
+          animation-delay: 300ms;
+}
+.open-to-top {
+  -webkit-transform: translateY(50px);
+      -ms-transform: translateY(50px);
+          transform: translateY(50px);
+}
+.open-to-bottom {
+  -webkit-transform: translateY(-50px);
+      -ms-transform: translateY(-50px);
+          transform: translateY(-50px);
+}
+.open-to-left {
+  -webkit-transform: translateX(50px);
+      -ms-transform: translateX(50px);
+          transform: translateX(50px);
+}
+.open-to-right {
+  -webkit-transform: translateX(-50px);
+      -ms-transform: translateX(-50px);
+          transform: translateX(-50px);
+}
+.element-show {
+  /*opacity: 1;*/
+  -webkit-animation-name: openElement;
+          animation-name: openElement;
+}
+.animation-no-js {
+  opacity: 1;
+  -webkit-transform: translate(0, 0);
+      -ms-transform: translate(0, 0);
+          transform: translate(0, 0);
+}
+@-webkit-keyframes openElement {
+  to {
+    -webkit-transform: translate(0, 0);
+            transform: translate(0, 0);
+    opacity: 1;
+  }
+}
+@keyframes openElement {
+  to {
+    -webkit-transform: translate(0, 0);
+            transform: translate(0, 0);
+    opacity: 1;
   }
 }
 .container {
@@ -2084,29 +2118,20 @@ ul.submenu li a:focus {
   line-height: 19px;
   text-align: center;
   color: rgba(0, 0, 0, 0.7);
-  -webkit-animation-fill-mode: forwards;
-          animation-fill-mode: forwards;
-  -webkit-animation-duration: 0.3s;
-          animation-duration: 0.3s;
-  -webkit-animation-name: openElement;
-          animation-name: openElement;
-  -webkit-animation-delay: 500ms;
-          animation-delay: 500ms;
-  opacity: 0;
-  -webkit-transition: all 0.25s ease-out;
-  transition: all 0.25s ease-out;
+  -webkit-animation-delay: 400ms;
+          animation-delay: 400ms;
 }
 .advantages__list li:nth-child(2) {
-  -webkit-animation-delay: 700ms;
-          animation-delay: 700ms;
+  -webkit-animation-delay: 600ms;
+          animation-delay: 600ms;
 }
 .advantages__list li:nth-child(3) {
-  -webkit-animation-delay: 900ms;
-          animation-delay: 900ms;
+  -webkit-animation-delay: 800ms;
+          animation-delay: 800ms;
 }
 .advantages__list li:nth-child(4) {
-  -webkit-animation-delay: 1100ms;
-          animation-delay: 1100ms;
+  -webkit-animation-delay: 1000ms;
+          animation-delay: 1000ms;
 }
 .advantages__list li svg {
   width: 60px;

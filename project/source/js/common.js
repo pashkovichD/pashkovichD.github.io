@@ -158,6 +158,36 @@ function addClassShowDescription() {
   });
 }
 
+/*--- animation.js ---*/
+let animationNoJS = document.querySelectorAll('.animation-no-js');
+for (let el of animationNoJS) {
+	el.classList.remove('animation-no-js');
+}
+
+function onEntry(entry) {
+	entry.forEach(change => {
+		if (change.isIntersecting) {
+			let target = change.target;
+			target.classList.add('element-show');
+		}
+	});
+}
+
+let options = {
+	threshold: [0.5] 
+};
+let observer = new IntersectionObserver(onEntry, options);
+let elements = document.querySelectorAll('.open-to-top, .open-to-bottom, .open-to-left, .open-to-right');
+
+for (let elm of elements) {
+	observer.observe(elm);
+}
+
+
+
+
+
+
 /*--- hamburger.js ---*/
 // let hamburger = document.querySelector('.page-header__toggle-nav');
 // let nav = document.querySelector('.page-header__nav');

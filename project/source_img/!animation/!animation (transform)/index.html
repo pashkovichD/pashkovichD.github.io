@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Animation</title>
+
+	<style>
+		.wrap {
+			overflow: hidden;
+		}
+
+		.green {
+			background-color: green;
+		}
+
+		.red {
+			background-color: red;;
+		}
+
+		/* Задаем высоту большим блокам, чтобы у нас на странице получится скролл */
+		.element-big  {
+			width: 100%;
+			height: 1200px;
+		}
+
+		.element-animation {
+			margin: 2rem 0;
+			font-size: 3rem;
+
+		/* Скроем элемент в начальном состоянии */
+			/*opacity: 0;
+			transform: translateY(20px);*/
+		}
+
+		/*.element-animation.element-show {
+			opacity: 1;
+			transition: all 1.5s;
+			transform: translateY(0%);
+		}*/
+
+		ul {
+			display: flex;
+			gap: 20px;
+			list-style-type: none;
+		}
+
+		li {
+			width: 100px;
+			height: 100px;
+			background-color: red;
+		}
+
+		li:nth-child(2) {
+			/*background-color: green;*/
+			transition-delay: 700ms;
+		}
+
+		li:nth-child(3) {
+			/*background-color: blue;*/
+			transition-delay: 900ms;
+		}
+
+		li:nth-child(4) {
+			/*background-color: orange;*/
+			transition-delay: 1100ms;
+		}
+
+		.open-to-top, 
+		.open-to-bottom,
+		.open-to-left,
+		.open-to-right {
+			opacity: 0;
+			transition: all .3s ease-out;
+			transition-delay: 500ms;
+		}
+
+		.open-to-top {
+			transform: translateY(50px);
+		}		
+
+		.open-to-bottom {
+			transform: translateY(-50px);
+		}
+
+		.open-to-left {
+			transform: translateX(50px);
+		}
+
+		.open-to-right {
+			transform: translateX(-50px);
+		}
+
+		.element-show {
+			opacity: 1;
+			transform: translate(0,0);
+		}
+
+		.animation-no-js {
+			opacity: 1;
+			transform: translate(0,0);
+		}
+	</style>
+
+</head>
+<body>
+	<div class="wrap">
+		<div class="element-big green"></div>
+		<div class="element-animation open-to-top animation-no-js">
+			Текст, который будет появляться при скролле
+		</div>
+		<div class="element-big green"></div>
+		<ul>
+			<li class="open-to-top animation-no-js"></li>
+			<li class="open-to-top animation-no-js"></li>
+			<li class="open-to-top animation-no-js"></li>
+			<li class="open-to-top animation-no-js"></li>
+		</ul>
+		<!-- <div class="element-big red"></div>
+		<div class="element-animation open-to-bottom animation-no-js">
+			Текст, который будет появляться при скролле
+		</div>
+		<div class="element-big green"></div>
+		<div class="element-animation open-to-left animation-no-js">
+			Текст, который будет появляться при скролле
+		</div>
+		<div class="element-big red"></div>
+		<div class="element-animation open-to-right animation-no-js">
+			Текст, который будет появляться при скролле
+		</div> -->
+	</div>
+
+	<script>
+		let animationNoJS = document.querySelectorAll('.animation-no-js');
+		for (let el of animationNoJS) {
+			el.classList.remove('animation-no-js');
+		}
+
+		function onEntry(entry) {
+			entry.forEach(change => {
+				if (change.isIntersecting) {
+					let target = change.target;					
+					target.classList.add('element-show');
+					// change.target.classList.add('element-show');
+				}
+			});
+		}
+
+		let options = {
+			threshold: [0.5] 
+		};
+		let observer = new IntersectionObserver(onEntry, options);
+		let elements = document.querySelectorAll('.open-to-top, .open-to-bottom, .open-to-left, .open-to-right');
+
+		for (let elm of elements) {
+			observer.observe(elm);
+		}
+	</script>
+
+
+</body>
+</html>
