@@ -2118,20 +2118,18 @@ ul.submenu li a:focus {
   line-height: 19px;
   text-align: center;
   color: rgba(0, 0, 0, 0.7);
-  -webkit-animation-delay: 400ms;
-          animation-delay: 400ms;
 }
 .advantages__list li:nth-child(2) {
-  -webkit-animation-delay: 600ms;
-          animation-delay: 600ms;
+  -webkit-animation-delay: 500ms;
+          animation-delay: 500ms;
 }
 .advantages__list li:nth-child(3) {
-  -webkit-animation-delay: 800ms;
-          animation-delay: 800ms;
+  -webkit-animation-delay: 700ms;
+          animation-delay: 700ms;
 }
 .advantages__list li:nth-child(4) {
-  -webkit-animation-delay: 1000ms;
-          animation-delay: 1000ms;
+  -webkit-animation-delay: 900ms;
+          animation-delay: 900ms;
 }
 .advantages__list li svg {
   width: 60px;
