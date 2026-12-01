@@ -23,7 +23,6 @@ window.addEventListener('resize', () => {
 // 	overlay.style.top = topPosition - 20 + 'px';
 // }
 
-
 let btnCatalog = document.querySelector('.btn-catalog');
 let sidebarMenuList = document.querySelector('.sidebar__menu');
 let overlay = document.querySelector('.overlay');
