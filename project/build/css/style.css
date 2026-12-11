@@ -2248,7 +2248,10 @@ ul.submenu li a:focus {
   gap: 20px;
 }
 .production__list li {
-  width: calc(33% - 10px);
+  -webkit-box-flex: 1;
+      -ms-flex-positive: 1;
+          flex-grow: 1;
+  width: 30%;
   background-color: #ffffff;
   -webkit-transform: translateY(0) !important;
       -ms-transform: translateY(0) !important;
