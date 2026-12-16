@@ -2330,9 +2330,6 @@ ul.submenu li a:focus {
 }
 .delivery {
   margin-bottom: 70px;
-}
-.delivery__top {
-  margin-bottom: 20px;
   padding: 30px 30px;
   background-color: #ffffff;
 }
@@ -2391,6 +2388,27 @@ ul.submenu li a:focus {
   .delivery__list {
     padding-left: 40px;
   }
+}
+.payment {
+  margin-bottom: 70px;
+  padding: 30px 30px;
+}
+.payment__title {
+  margin: 0;
+  margin-bottom: 20px;
+  font-size: 28px;
+  line-height: normal;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-align: left;
+}
+.payment__title span {
+  color: #cd4b44;
+}
+.payment__desc {
+  margin-bottom: 20px;
+  font-size: 16px;
+  line-height: 1.75;
 }
 .form {
   min-height: 160px;
